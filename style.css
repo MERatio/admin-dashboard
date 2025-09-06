@@ -44,7 +44,7 @@ body {
   min-height: 100vh;
   display: grid;
   grid-template-rows: auto 1fr;
-  grid-template-columns: 300px 1fr;
+  grid-template-columns: 350px 1fr;
 }
 
 .main-header {
@@ -126,8 +126,55 @@ body {
 }
 
 .left-sidebar {
+  color: #fff;
   background-color: var(--bg-blue);
   grid-row: 1 / -1;
+}
+
+.main-nav {
+  fill: #fff;
+  padding: 20px;
+}
+
+.main-nav-header,
+.main-nav-link-list a {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+}
+
+.main-nav-header {
+  font-size: 1.8rem;
+  margin-bottom: 60px;
+}
+
+.main-nav-header svg {
+  width: 50px;
+}
+
+.main-nav-link-list {
+  list-style: none;
+  padding: 0px 10px;
+  display: grid;
+  gap: 25px;
+}
+
+.main-nav-link-item:nth-child(6) {
+  margin-bottom: 35px;
+}
+
+.main-nav-link-item svg {
+  width: 25px;
+}
+
+.main-nav-link-item a {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: inherit;
+  text-decoration: none;
+  gap: 25px;
 }
 
 .middle {
